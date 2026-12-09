@@ -6,17 +6,16 @@ A practical, community-driven resource for creating better digital experiences.
 
 Open Source UX Toolkit is an open-source project designed to help UI/UX designers, product designers, and developers learn and apply better user experience practices.
 
-The goal is to make UX knowledge accessible, practical, and easy to understand.
+Our goal is to make UX knowledge accessible, practical, and easy to understand.
 
-## What This Toolkit Covers
+## Guidelines
 
-- UI Design Principles
-- UX Best Practices
-- Mobile App Usability
-- Accessibility Guidelines
-- Form Design
-- Navigation Patterns
-- UX Research Methods
+Explore our UX resources:
+
+- [UI Design Principles](guidelines/ui-design-principles.md)
+- [Mobile UX Best Practices](guidelines/mobile-ux-best-practices.md)
+- [Accessibility Checklist](guidelines/accessibility-checklist.md)
+- [Form Design Guidelines](guidelines/form-design-guidelines.md)
 
 ## Who Is This For?
 
@@ -38,7 +37,7 @@ The goal is to make UX knowledge accessible, practical, and easy to understand.
 
 Contributions are welcome!
 
-You can contribute by:
+You can help by:
 - Improving existing guidelines.
 - Adding practical UX examples.
 - Sharing accessibility recommendations.
@@ -47,12 +46,13 @@ You can contribute by:
 
 ## Roadmap
 
-- [ ] Create UI design guidelines.
+- [x] Create UI design guidelines.
+- [x] Add accessibility guidelines.
+- [x] Document mobile UX best practices.
+- [x] Add form design guidelines.
 - [ ] Build a UX audit checklist.
-- [ ] Add accessibility guidelines.
-- [ ] Document mobile UX best practices.
 - [ ] Add practical design examples.
-- [ ] Welcome community contributions.
+- [ ] Welcome community contributors.
 
 ## License
 
