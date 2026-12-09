@@ -18,6 +18,8 @@ Explore our UX resources:
 - [Form Design Guidelines](guidelines/form-design-guidelines.md)
 - [UX Audit Checklist](guidelines/ux-audit-checklist.md)
 - - [Good vs Bad Navigation Design](examples/good-vs-bad-navigation.md)
+- ## Practical Examples
+- - [Good vs Bad Error Messages](examples/good-vs-bad-error-messages.md)
 ## Who Is This For?
 
 - Beginners learning UI/UX design
