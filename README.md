@@ -17,6 +17,7 @@ Explore our UX resources:
 - [Accessibility Checklist](guidelines/accessibility-checklist.md)
 - [Form Design Guidelines](guidelines/form-design-guidelines.md)
 - [UX Audit Checklist](guidelines/ux-audit-checklist.md)
+- - [Good vs Bad Navigation Design](examples/good-vs-bad-navigation.md)
 ## Who Is This For?
 
 - Beginners learning UI/UX design
