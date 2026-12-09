@@ -16,7 +16,7 @@ Explore our UX resources:
 - [Mobile UX Best Practices](guidelines/mobile-ux-best-practices.md)
 - [Accessibility Checklist](guidelines/accessibility-checklist.md)
 - [Form Design Guidelines](guidelines/form-design-guidelines.md)
-
+- [UX Audit Checklist](guidelines/ux-audit-checklist.md)
 ## Who Is This For?
 
 - Beginners learning UI/UX design
@@ -50,7 +50,7 @@ You can help by:
 - [x] Add accessibility guidelines.
 - [x] Document mobile UX best practices.
 - [x] Add form design guidelines.
-- [ ] Build a UX audit checklist.
+- [x] Build a UX audit checklist.
 - [ ] Add practical design examples.
 - [ ] Welcome community contributors.
 
